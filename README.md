@@ -1,6 +1,6 @@
 # 황정현 | Financial AI & Data Portfolio
 
-금융 업무를 이해하고 AI 기능을 실제 서비스와 의사결정 흐름에 연결해 온 프로젝트를 소개합니다. 사내 AI 에이전트와 공통 플랫폼, 금융 문서 RAG, 신용위험 기반 투자전략을 중심으로 의료영상·생성형 AI·공간분석 경험까지 담았습니다. 각 프로젝트에서는 제가 직접 담당한 범위와 팀 전체 결과를 구분합니다.
+금융 업무를 이해하고 AI 기능을 실제 서비스와 의사결정 흐름에 연결해 온 프로젝트를 소개합니다. 사내 AI 에이전트와 공통 플랫폼, 금융 문서 RAG, 신용위험 기반 투자전략과 은행계좌 개설 사기 탐지를 중심으로 의료영상·생성형 AI·공간분석 경험까지 소개합니다. 각 프로젝트에서는 제가 직접 담당한 범위와 팀 전체 결과를 구분합니다.
 
 [GitHub Profile](https://github.com/hhjhhjh)
 
@@ -9,6 +9,7 @@
 - 투자운용 현장의 리스크관리, 컴플라이언스, 회의록과 데이터 적재 업무를 AI 에이전트와 자동화 파이프라인으로 구현했습니다.
 - LLM의 비결정적 출력과 고정된 판단 로직을 분리하고 비동기 작업, 공통 SDK, 캐시와 장애 대응 구조를 갖춘 서비스로 발전시켰습니다.
 - 신용위험 예측을 대출 승인 기준, 현금흐름, IRR과 Sharpe Ratio로 연결해 모델을 실제 투자 의사결정 관점에서 평가했습니다.
+- 사기 비율 약 1.1%의 은행계좌 개설 데이터에서 신경망과 손실함수를 비교하고, 시간 분할·반복 실험·고정 임계값 평가와 예측 근거 분석을 수행했습니다.
 - 금융 문서의 표·본문 분리와 SQL 조회를 구현하고, 팀의 SQL·벡터 검색 결합 RAG 시스템 개발에 참여했습니다.
 - 의료영상·임상정보의 멀티모달 학습과 불균형 분류, 생성형 AI와 공간분석 프로젝트로 데이터 유형과 문제 범위를 확장했습니다.
 
@@ -38,6 +39,16 @@
 `Python` `Random Forest` `LightGBM` `IRR` `Sharpe Ratio`
 
 [상세 설명](projects/lending-club.md) · [원본 저장소](https://github.com/SNU-Bigdata-Fintech-AI/Lending-Club-Project)
+
+### 🏧 은행계좌 개설 사기 탐지
+
+- 프로젝트: BAF Base 합성 데이터 100만 건에서 손실함수와 신경망 구조가 사기 탐지에 미치는 영향을 비교한 개인 심층학습 연구입니다.
+- 직접 기여: 시간 순서에 따른 데이터 분할과 전처리, PyTorch 기반 여섯 모델·학습 방법 비교, 세 시드 반복 실험, 고정 임계값 Test 평가와 Integrated Gradients 기반 예측 근거 분석까지 수행했습니다.
+- 결과: Validation에서 선정한 FT-Transformer가 비교한 여섯 방법 중 가장 높은 Test 평균 Average Precision 0.218933과 ROC-AUC 0.898054를 기록했습니다. 사기 탐지·누락과 정상 오탐·정상 판정에 대한 예측 근거를 총 658건에서 분석했습니다.
+
+`Python` `PyTorch` `FT-Transformer` `Imbalanced Classification` `Captum` `Integrated Gradients`
+
+[상세 설명](projects/bank-account-fraud-detection.md) · [원본 저장소](https://github.com/hhjhhjh/bank-account-fraud-detection)
 
 ### 📄 AuditQA: 삼성전자 감사보고서 RAG QA 시스템
 
