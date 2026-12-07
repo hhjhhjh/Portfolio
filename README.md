@@ -44,10 +44,10 @@
 ### 📈 Lending Club 대출 투자 전략
 
 - 프로젝트: 부도확률 예측을 대출 승인 임계값과 현금흐름 기반 수익률에 연결해 Sharpe Ratio를 최적화한 프로젝트입니다.
-- 직접 기여: 데이터 전처리와 Random Forest·LightGBM 모델 구현 및 반복 실험을 담당했습니다.
+- 직접 기여: 데이터 전처리와 Random Forest·LightGBM·XGBoost 모델 구현 및 반복 실험을 담당했습니다.
 - 결과: 팀의 별도 테스트 실험에서는 XGBoost가 약 0.116의 Sharpe Ratio를 기록했습니다.
 
-`Python` `Random Forest` `LightGBM` `IRR` `Sharpe Ratio`
+`Python` `Random Forest` `LightGBM` `XGBoost` `IRR` `Sharpe Ratio`
 
 [상세 설명](projects/lending-club.md) · [원본 저장소](https://github.com/SNU-Bigdata-Fintech-AI/Lending-Club-Project)
 
