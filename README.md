@@ -11,6 +11,7 @@
 - 신용위험 예측을 대출 승인 기준, 현금흐름, IRR과 Sharpe Ratio로 연결해 모델을 실제 투자 의사결정 관점에서 평가했습니다.
 - 사기 비율 약 1.1%의 은행계좌 개설 데이터에서 신경망과 손실함수를 비교하고, 시간 분할·반복 실험·고정 임계값 평가와 예측 근거 분석을 수행했습니다.
 - 금융 문서의 표·본문 분리와 SQL 조회를 구현하고, 팀의 SQL·벡터 검색 결합 RAG 시스템 개발에 참여했습니다.
+- 주가 급변 사건과 SEC 공시를 연결하는 리서치 워크스페이스를 개발하고, 공시 인용·수치 대조·분석 시점 조건을 화면과 API에 반영했습니다.
 - 의료영상·임상정보의 멀티모달 학습과 불균형 분류, 생성형 AI와 공간분석 프로젝트로 데이터 유형과 문제 범위를 확장했습니다.
 
 ## 주요 수상
@@ -29,6 +30,16 @@
 `Python` `FastAPI` `React` `LangGraph` `LLM/RAG` `MongoDB` `Redis` `Docker`
 
 [상세 설명](projects/kiwoom-ai-platform.md) · 원본 저장소: 비공개 사내 저장소
+
+### 🔎 Portfolio Event Agent: 주가 급변 사건·공시 분석
+
+- 프로젝트: FINE 팀 프로젝트를 바탕으로 개인 고도화한 금융 리서치 워크스페이스입니다. 기관의 공개 보유 내역에서 주가 급변 사건을 탐색하고 가격·SEC 공시·RAG 브리핑을 함께 확인합니다.
+- 직접 기여: React·TypeScript 화면과 FastAPI 공통 분석 서비스를 구현하고, 공시 인용 연결·검토 결과 표시·분석 시점 조건 통일·합성 데모·Docker 실행 환경을 개발했습니다.
+- 결과: 사건 탐색부터 RAG·Baseline 비교, 공시 질의응답과 기존 평가 조회까지 연결했습니다. 실제 DB·모델을 연결한 세 사건의 소규모 검증에서 브리핑 생성과 근거 부족 시 모델 미호출·보류 동작을 확인했습니다.
+
+`Python` `FastAPI` `React` `TypeScript` `LangGraph` `PostgreSQL` `pgvector` `Docker`
+
+[상세 설명](projects/portfolio-event-agent.md) · [원본 저장소](https://github.com/hhjhhjh/portfolio-event-agent) · [시연 영상](https://www.youtube.com/watch?v=De2iVZ2Ta2U)
 
 ### 📈 Lending Club 대출 투자 전략
 
